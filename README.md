@@ -10,5 +10,6 @@ One line, in the bank account's own voice, texted to its owner at
 2:07 a.m. after an impulse buy: a $327 inflatable hot tub, $12.04
 left, both of them awake now, and rent due Tuesday.
 
-Run it with `python3 main.py`; it prints the single line
-(144 characters, inside the 180-character limit).
+Run it with `python3 main.py`; it writes the single line to
+`/output/entry.txt` and prints it (142 characters, inside the
+180-character limit).
